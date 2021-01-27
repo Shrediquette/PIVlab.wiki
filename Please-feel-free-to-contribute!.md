@@ -1,1 +1,2 @@
 I would like to keep PIVlab compatible with MATLAB R2010b, and I would like to have it depend only on MATLAB and the image processing toolbox.
+I have compiled [a list of bugs and future enhancements here](https://github.com/Shrediquette/PIVlab/issues). I am slowly working through it, feel free to help! I am testing my changes in [my development branch](https://github.com/Shrediquette/PIVlab/tree/Development_William) before I merge them with the master. New releases are published if there is a bug fix or enhancement that potentially helps more than one single user.
