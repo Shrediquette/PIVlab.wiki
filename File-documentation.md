@@ -1,4 +1,4 @@
-This document explains all files that are part of PIVlab. The files are listed in alphabetical order.
+This document explains all files and functions that are part of PIVlab. The files are listed in alphabetical order.
 # accuracy.m
 Test script for new users. Generates random artificial PIV images, analyzes them and compares the calculated velocity with the true velocity.
 # background_GUI.fig, .m
