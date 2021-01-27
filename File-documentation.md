@@ -59,5 +59,5 @@ Performs cross-correlation, linear and spline interpolation, to test the process
 Contains information on code that I used but did not program myself.
 # uipickfiles.m
 From Douglas M. Schwarz: A modified version of the original code. Used to select data, display a preview and import it to PIVlab.
-#vid_import.m
+# vid_import.m
 An additional GUI that is used to import video files. Start / end frame and frame rate can be selected.
