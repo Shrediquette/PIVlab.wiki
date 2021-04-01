@@ -41,6 +41,8 @@ Displays a window with information on how to cite the software
 Example script how to use PIVlab from the commandline. Settings in the variables "s" and "p" can be modified, and a mask and a region of interest can be specified. This script loads images, processes them, and saves the correlation result in a mat file.
 # PIVlab_GUI.m
 The most important file in PIVlab. Contains the GUI and many functions for processing the data. It contains about 250 functions / callbacks, as PIVlab has a massive GUI. If I ever happen to acquire an extra life, I will document every single function – promised! Until then, you need to look at the code yourself. As always, I will help you understand the code if you have problems.
+# PIVlab_image_filter.m
+Filters velocity vectors based on the local contrast and local brightness of the input images. This can help to exclude areas with low seeding, shadows or reflective objects automatically.
 # PIVlab_postproc.m
 Post-processes vector map data that was generated in PIVlab. It contains a filter for velocity limits, a local median check and a stdev filter.
 # PIVlab_preproc.m
