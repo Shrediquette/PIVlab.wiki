@@ -9,7 +9,7 @@ Download the latest 'PIVlab.mltbx' from [here](https://github.com/Shrediquette/P
 # Support
 You can get support in the [Google Groups forum](https://groups.google.com/forum/?hl=en-GB#!forum/pivlab). Usually I am very responsive. If you have problems analyzing your data, please always provide the original data in the forum. And if I have a fix or a solution for your problem, please give me feedback if it worked!
 # Tutorial
-A tutorial for PIVlab with step-by-step instructions [is available here](https://pivlab.blogspot.com/p/blog-page_19.html). If you prefer watching videos and the wall paper of my old flat in Bremen, you can [watch a Youtube clip here](https://www.youtube.com/watch?v=Sp3Ounq07Qc).
+A tutorial for PIVlab with step-by-step instructions [is available here](https://pivlab.blogspot.com/p/blog-page_19.html). If you prefer watching videos, you can watch three tutorial videos here: [Part 1/3](https://www.youtube.com/watch?v=g2hcTRAzBvY), [Part 2/3](https://www.youtube.com/watch?v=15RTs_USHFk) and [Part 3/3](https://www.youtube.com/watch?v=47NCB_RFiE8).
 # Documentation
 All files of PIVlab are introduced in brief [on a separate wiki page](https://github.com/Shrediquette/PIVlab/wiki/File-documentation). A [software paper](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.bl/) summarizes information on PIVlab. And a chapter in my [PhD thesis shows some extensive accuracy tests](http://www.rug.nl/research/portal/files/14094707/Chapter_2.pdf).
 
