@@ -15,4 +15,4 @@ All files of PIVlab are introduced in brief [on a separate wiki page](https://gi
 
 # Contribute
 You can support PIVlab development by [contributing code](https://github.com/Shrediquette/PIVlab/wiki/Please-feel-free-to-contribute!), writing documentation, [donating via Paypal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7XZNJQSNCHFUY) (so that I can update my Matlab license from time to time) and giving a comment and rating on [Matlabs FileExchange Website](https://de.mathworks.com/matlabcentral/fileexchange/27659). The best way for supporting PIVlab is to buy hardware for PIVlab from OPTOLUTION, the company I am working for. If OPTOLUTION generates some money with PIVlab hardware, then I can spend more of my working time for improving PIVlab. Have a look at the available hardware here, or contact us for customized hardware:
-[OPTOLUTION PIV hardware for PIVlab](https://www.optolution.com/en/news/single-view-en/piv-system-based-on-pivlab/)
+[OPTOLUTION PIV hardware for PIVlab](https://www.optolution.com/en/products/piv/)
