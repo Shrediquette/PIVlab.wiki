@@ -11,6 +11,7 @@ Unfortunately, there are some limitations of the Chronos, and it is also pretty 
 * Stripes in image? Cover lens. Go to "Util" -> "Factory" -> "Black calibrate all resolutions" on the Chronos touchscreen
 * Still stripes? Set camera to desired resolution, then goto main screen -> "Black cal" on the Chronos touchscreen
 * Sometimes it also helps to change resolution to remove the stripes.
+* A frame rate of 1000 fps is not possible on the Chronos when using an external trigger. In order to use 1000 fps, you need to slightly reduce the resolution to something like 1280x960 or 1280x720. I have no clue why this is the case.
 * In many cases, the Chronos will not properly shut down when you press the power button. A long press will force the camera to shut down. This seems to happen whenever the camera is configured to be triggered externally.
 * When powering the camera on, it is sometimes not clear if the camera is booting or if it hangs. Powering up the camera takes some time, so you may need to wait between 30s and a minute.
 # General tips
