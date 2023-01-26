@@ -1,4 +1,4 @@
-# This page tells you how to setup your pco camera with PIVlab
+This page tells you how to setup your pco camera with PIVlab
 1. Install pco camware: https://www.pco.de/software/camera-control-software/pcocamware/
 2. Install pco.matlab: https://www.pco.de/software/third-party-software/matlab/
 3. Install the pco USB driver: https://www.pco.de/support/interface/scientific-cameras-1/pcopanda-26-ds/
