@@ -1,4 +1,4 @@
 The OPTOcam requires the [image acquisition toolbox from Mathworks](https://de.mathworks.com/products/image-acquisition.html). This is included in many Matlab licenses from universities.
 Furthermore, you need to install the pylon Runtime, which is available here ([direct link](https://www.baslerweb.com/fp-1668421107/media/downloads/software/pylon_software/pylon_Runtime_7.2.1.25747.exe)), or here ([link to the basler software website](https://www.baslerweb.com/en/downloads/software-downloads/)).
-Furthermore, you need to install the [Image Acquisition Toolbox Support Package for GenICam Interface](https://de.mathworks.com/matlabcentral/fileexchange/45180-image-acquisition-toolbox-support-package-for-genicam-interface?s_tid=srchtitle).
+Then, you need to install the [Image Acquisition Toolbox Support Package for GenICam Interface](https://de.mathworks.com/matlabcentral/fileexchange/45180-image-acquisition-toolbox-support-package-for-genicam-interface?s_tid=srchtitle).
 When this is finished, start PIVlab with the camera plugged into a USB3.0 port, select the suitable configurations (e.g. "PIVlab LD-PS + OPTOcam 2/80), and start your PIV analyses!
