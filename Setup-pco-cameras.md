@@ -8,7 +8,7 @@ This page tells you how to setup your pco camera with PIVlab
 * If you just downloaded and unzipped the zip archive, then navigate to the destination folder you chose.
 6. Open the folder of the pco.matlab installation from step 2, and run pco.matlab\scripts\setup_files.m in Matlab
 7. Now copy all the contents of folder "scripts" **_except_** pco_camera_open_close.m and pco_camera_subfunction.m to "PIVlab\PIVlab_capture_resources\PCO_resources\scripts in the PIVlab folder you located in step 4. 
-8. Plug in your pco camera
+8. Plug in your pco camera. Please take care to fully insert (tighten the two screws!) the USB cable in the camera.
 9. Run pco_camera_info.m in the scripts folder to see information about your pco camera. This should run without errors.
 Done. You can now use your pco camera in the PIVlab_GUI.
 
