@@ -5,7 +5,8 @@ Not sure what PIVlab is, how it looks like, and if it is easy enough to use? The
 ### Requirements
 PIVlab needs Matlab and the image processing toolbox to run. It is compatible with releases from Matlab R2019b and later. PIVlab checks for all requirements during startup and will warn you if something misses.
 ### Setup
-Download the latest 'PIVlab.mltbx' from [here](https://github.com/Shrediquette/PIVlab/releases), and run it on your computer. It will automatically add the PIVlab toolbox and app in your Matlab installation. Alternatively (my preferred method, but also the only way if your Matlab release is older than R2015b [8.6]), download the zip file from GitHub by going [here](https://github.com/Shrediquette/PIVlab/releases), click 'Source code (zip)' of the latest release and extract the contents to a new folder in your Matlab work directory. Then run PIVlab_GUI.m.
+My preferred method is to download the zip file from GitHub by going [here](https://github.com/Shrediquette/PIVlab/releases), click 'Source code (zip)' of the latest release and extract the contents to a new folder in your Matlab work directory. Then run PIVlab_GUI.m.
+Alternatively, download the latest 'PIVlab.mltbx' from [here](https://github.com/Shrediquette/PIVlab/releases), and run it on your computer. It will automatically add the PIVlab toolbox and app in your Matlab installation. 
 # Support
 You can get support in the [Google Groups forum](https://groups.google.com/forum/?hl=en-GB#!forum/pivlab). Usually I am very responsive. If you have problems analyzing your data, please always provide the original data in the forum. And if I have a fix or a solution for your problem, please give me feedback if it worked!
 # Tutorial
@@ -15,4 +16,4 @@ All files of PIVlab are introduced in brief [on a separate wiki page](https://gi
 
 # Contribute
 You can support PIVlab development by [contributing code](https://github.com/Shrediquette/PIVlab/wiki/Please-feel-free-to-contribute!), writing documentation, [donating via Paypal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7XZNJQSNCHFUY) (so that I can update my Matlab license from time to time) and giving a comment and rating on [Matlabs FileExchange Website](https://de.mathworks.com/matlabcentral/fileexchange/27659). The best way for supporting PIVlab is to buy hardware for PIVlab from OPTOLUTION, the company I am working for. If OPTOLUTION generates some money with PIVlab hardware, then I can spend more of my working time for improving PIVlab. Have a look at the available hardware here, or contact us for customized hardware:
-[OPTOLUTION PIV hardware for PIVlab](https://www.optolution.com/en/products/piv/)
+[OPTOLUTION PIV hardware for PIVlab](https://optolution.com/en/products/particle-image-velocimetry-piv/)
