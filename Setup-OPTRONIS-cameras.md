@@ -13,7 +13,7 @@ Furthermore, you need to install the EGRABBER FOR COAXLINK from Euresys. Get the
 
 Then, you need to install the [Image Acquisition Toolbox Support Package for GenICam Interface](https://de.mathworks.com/matlabcentral/fileexchange/45180-image-acquisition-toolbox-support-package-for-genicam-interface?s_tid=srchtitle).
 
-The OPTRONIS cameras need to be configured to default to external trigger. The framegrabber firmware needs to be "1-camera". **If you bought your camera and framegrabber from OPTOLUTION, then this is already done.**
+The OPTRONIS cameras need to be configured to default to external trigger. The framegrabber firmware needs to be "1-camera". _**If you bought your camera and framegrabber from OPTOLUTION, then this is already done.**_
 
 Connect the camera to the framegrabber using the four coaxial cables. You need to connect them in the right order: 1-A, 2-B, 3-C, 4-D. Don't forget to connect the trigger cable (Aux. port on the OPTRONIS) to the laser or synchronizer.
 
