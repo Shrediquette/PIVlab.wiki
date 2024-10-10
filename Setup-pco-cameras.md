@@ -1,7 +1,7 @@
 This page tells you how to setup your pco camera with PIVlab
-1. Install pco camware: https://www.pco.de/software/camera-control-software/pcocamware/
-2. Install pco.matlab: https://www.pco.de/software/third-party-software/matlab/
-3. Install the pco USB driver: https://www.pco.de/support/interface/scientific-cameras-1/pcopanda-26-ds/
+1. Install pco camware: https://www.excelitas.com/product/pco-camera-control-software
+2. Install pco.matlab: https://www.excelitas.com/product/pco-software-development-kits
+3. Install the PCO USB 3.0 Interface Driver: https://www.excelitas.com/product/pco-interface-drivers
 4. Download and install Matlab Compiler: https://de.mathworks.com/matlabcentral/fileexchange/52848-matlab-support-for-mingw-w64-c-c-compiler
 5. Navigate to your PIVlab installation. The folder depends on how you installed PIVlab:
 * If you installed the mltbx file, then, on the MATLAB® Home tab, in the Environment section, click Add-Ons > Manage Add-ons. Then click on the three vertical dots and choose "Open Folder". If PIVlab appears twice in this list, you will have to do the following steps for all of these entries.
