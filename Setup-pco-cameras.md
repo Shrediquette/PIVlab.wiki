@@ -1,6 +1,6 @@
 This page tells you how to setup your pco camera with PIVlab
 
-# Instructions for PIVlab until version >= 3.07 (for older versions, see below)
+# Instructions for PIVlab version >= 3.07 (for older versions, see below)
 1. Install pco camware: https://www.excelitas.com/product/pco-camera-control-software
 2. Install pco.matlab: https://www.excelitas.com/product/pco-software-development-kits
 3. Install the PCO USB 3.0 Interface Driver: https://www.excelitas.com/product/pco-interface-drivers
