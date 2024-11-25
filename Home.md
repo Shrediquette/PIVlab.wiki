@@ -11,16 +11,16 @@ PIVlab is a free graphical user interface (GUI) based particle image velocimetry
 _**Still not sure what exactly PIVlab is, how it looks like, if it is easy enough to use, and if it really is a good choice for doing PIV?**_ Then have a look at a quick [video demo of how PIVlab looks like](https://www.youtube.com/watch?v=P9HDj4oGS98) (very old video, but it shows the principle). Some example results [are presented here](https://www.youtube.com/watch?v=LXtrEX5X6SI). Many researchers have published papers (>5000)  in high impact journals with the help of PIVlab in the past. Papers citing PIVlab can be found via [this Google Scholar link](https://scholar.google.de/scholar?hl=de&as_sdt=0%2C5&q=%28%22pivlab%22+%7C+%22piv+lab%22%29+AND+%28%22piv%22+%7C+%22particle+image+velocimetry%22%29+-%22%40pivlab.net%22&btnG=).
 
 # Installation instructions
-
+## Stand-alone application
+tbd
+## Matlab toolbox
 ### Requirements
-
 PIVlab needs Matlab and the image processing toolbox to run. It is compatible with releases from Matlab R2019b and later. PIVlab checks for all requirements during startup and will warn you if something misses.
-
 ### Setup
-
 My preferred method is to download the zip file from GitHub by going [here](https://github.com/Shrediquette/PIVlab/releases), click 'Source code (zip)' of the latest release and extract the contents to a new folder in your Matlab work directory. Then run PIVlab\_GUI.m.  
 Alternatively, download the latest 'PIVlab.mltbx' from [here](https://github.com/Shrediquette/PIVlab/releases), and run it on your computer. It will automatically add the PIVlab toolbox and app in your Matlab installation.
-
+## Matlab online
+See the video quickstart here: [Youtube video](https://www.youtube.com/watch?v=EQHfAmRxXw4)
 # Tutorials
 
 A text-based quickstart manual for PIVlab with step-by-step instructions [is available here](https://github.com/Shrediquette/PIVlab/wiki/Quickstart:-Analyze-PIV-data). If you prefer watching videos, you can watch the tutorial videos [here](https://github.com/Shrediquette/PIVlab/wiki/Video-tutorials).
