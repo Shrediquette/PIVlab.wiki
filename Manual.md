@@ -50,9 +50,13 @@ PIVlab offers a number of image pre-processing techniques, that can significantl
 
 ### **PIV settings**
 
-Proceed to _Analysis_ \-> _PIV settings_ to setup the cross-correlation for your image data. PIVlab features three different correlation algorithms: _Multipass FFT window deformation, ensemble multipass FFT window deformation, single pass direct cross correlation and optical flow (wavelet based, wOFV)._
+Proceed to _Analysis_ -> _PIV settings_ to setup the cross-correlation for your image data. PIVlab features three different correlation algorithms: _Multipass FFT window deformation, ensemble multipass FFT window deformation, single pass direct cross correlation and optical flow (wavelet based, wOFV)._
 
 The _Multipass FFT window deformation_ algorithm is enabled by default, and in most situations, it delivers the best / most robust results. By selecting this algorithm, your data will be analysed in several passes: The first pass uses relatively large interrogation areas to calculate the displacement of your image data reliably. The larger the interrogation areas, the better the signal-to-noise ratio, and the more robust is the cross correlation. But large interrogation areas will only give a very low vector resolution ("vectors per frame"). That is why you should decrease the size of the interrogation windows in the following passes. The displacement information of the first pass is used to offset the interrogation areas in the second pass and so on. This procedure yields a high vector resolution, a high signal-to-noise ratio, and a high dynamic velocity range. The interrogation areas of later passes are not only displaced, but they are also deformed. Read [my paper for more information on this](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.bl).  
 The general recommendation is to use about three passes (the more passes you use, the better will be the result, but it will also take a while to compute). Start with big interrogation areas (e.g. 128 pixels) and decrease gradually in the following passes (e.g. 64 pixels in pass 2, 32 pixels in pass 3). You don't need to use 'power of two' numbers for the size of the areas (this is because MATLAB uses [FFTW](http://www.fftw.org/) for the correlation, and that can handly arbitrary sizes):
 
 ![](https://github.com/user-attachments/assets/e868a565-de43-41a4-bca0-7fc6f3d3f9f6)
+
+Now, everything is ready for the PIV analysis.
+
+_**One further general remark on the choice of the interrogation area size:**_ _Very often, I notice that extremely small interrogation areas are used in the last pass. While this will increase the resolution of the vector map, it will also significantly increase noise and the amount of erroneous correlations. In many cases, high vector map resolutions are not really important. Think about this and make the interrogation areas as large as possible: You will get more accurate and more reliable results._
