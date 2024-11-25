@@ -10,3 +10,5 @@
 # Drawing masks
 tbd
 
+# General information about lasers, frame-straddling etc. in PIVlab
+[Youtube video](https://www.youtube.com/watch?v=8B5M31NWlJc)
