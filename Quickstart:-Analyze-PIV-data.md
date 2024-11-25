@@ -114,3 +114,26 @@ If the checkbox _Interpolate missing data_ is enabled, vectors will be filtered 
 Finally, click _Apply to all frames_ again and scan through all the frames (by using the slider on the lower left) to check if all data looks good. As mentioned above, interpolated vectors will be displayed in orange. You can also disable interpolation. **You should always aim for having only a very small amount of orange vectors, as these are not measured displacements / velocities, but just interpolated data!** If there are remaining erroneous vectors, try changing the velocity limits, or the other validation filters. You can also reject individual vectors by clicking _Manually reject vector_ in the _Velocity based validation_ panel. 
 
 Also check the _Valid detection probability (VDP)_ shown in the green / yellow / red box at the bottom: It should be above 90 % (but this strongly depends on your experimental conditions).
+
+## **Displaying derivatives**
+
+To display the vorticity in the flow, select _Plot_ -> _Spatial: Derive parameters/ modify data_. Select _Vorticity_ in the upper pop-up menu. You can smooth the data by enabling the check box next to _Smooth data_ and dragging the slider a bit to the right. Then click _Apply to all frames:_
+
+![](https://github.com/user-attachments/assets/ffcd7439-3377-4c99-998d-cfb81824dbc9)
+
+The limits of the colormap can be adjusted (by default, they are calculated automatically for each frame). This is especially useful when exporting videos where it is important that the colormap doesn't change during the video:
+
+![](https://github.com/user-attachments/assets/3911f9c7-cc95-4f16-94ef-8cfbaf27773e)
+
+You can also calculate the average velocity of several frames:
+
+Navigate to _Plot_ -> _Temporal: Derive parameters_ and click _Calculate mean._ Now, an additional frame will be automatically added to your session. It contains the mean velocity field of all frames. All masks of the frames you used to calculate this average will be combined. Vectors will be orange in the average frame, if more than half of the original vectors at that spot were interpolated before.
+
+##   
+Modifying plot appearance
+
+The scaling of vectors can be modified by selecting _Plot ->_ _Modify plot appearance_. The scaling of the vectors can be set to automatic mode, or vector display may be suppressed. You can enable a color bar /color legend when you want to have a reference for the colors displayed e.g. by vorticity. Additionally, you can change the colors of the vectors. The checkbox _enhance PIV image display_ will increase the brightness of the displayed image. Use this to improve legibility of dark images. 
+
+![](https://github.com/user-attachments/assets/2707d658-1fd2-4686-8135-6325c82de96f)
+
+Almost all steps mentioned above are also shown in three video tutorials. Furthermore these tutorials show how to work and analyze your results and how to export results in various formats. Watch these videos here.
