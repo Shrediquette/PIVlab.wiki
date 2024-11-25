@@ -48,7 +48,7 @@ PIVlab offers a number of image pre-processing techniques, that can significantl
 
 ![](https://github.com/user-attachments/assets/ff44abcf-f228-4abe-8129-ab424d50fc05)
 
-### **PIV settings**
+## **PIV settings**
 
 Proceed to _Analysis_ -> _PIV settings_ to setup the cross-correlation for your image data. PIVlab features three different correlation algorithms: _Multipass FFT window deformation, ensemble multipass FFT window deformation, single pass direct cross correlation and optical flow (wavelet based, wOFV)._
 
@@ -60,3 +60,31 @@ The general recommendation is to use about three passes (the more passes you use
 Now, everything is ready for the PIV analysis.
 
 _**One further general remark on the choice of the interrogation area size:**_ _Very often, I notice that extremely small interrogation areas are used in the last pass. While this will increase the resolution of the vector map, it will also significantly increase noise and the amount of erroneous correlations. In many cases, high vector map resolutions are not really important. Think about this and make the interrogation areas as large as possible: You will get more accurate and more reliable results._
+
+## Analysis
+
+Navigate to _Analysis_ -> _Analyze!_ in the menu and click _Analyze all frames_. 
+
+![](https://github.com/user-attachments/assets/70893efa-62ca-4f4a-acfe-5574a5d9f981)
+
+## Calibration / unit conversion (optional)
+
+You can calibrate (tell PIVlab how many pixels are one meter, and the time step between the images of one frame) whenever you want, but it is wise to do it before validating the data (see next step). Until now, the units in PIVlab are "pixels per frame": Click on a vector to have its "velocity" and coordinates displayed in the lower right corner of the program (_Current point: u: xxx \[px/fr\]_ etc.):
+
+![](https://github.com/user-attachments/assets/a44bbc01-f154-4843-8ef0-7cc624e84018)
+
+These units can be converted to real-world units (e.g. meters or meters per second) by navigating to _Calibration_ -> _Calibrate using current or external image_. Usually, you would now load your calibration image (which would e.g. show a ruler centered in the laser sheet). You would click on _Select reference length \[px\]_ and the click and drag to draw a line along a known distance. But in this example, we don't have a calibration image - someone forgot to record it. However, the calibration can also be done by using the currently displayed image: Click _Select reference length \[px\]_ and click and drag to draw a line along the diameter of the cylinder:
+
+![](https://github.com/user-attachments/assets/c6a8cfe7-3939-4646-98ea-3951b6c92bf5)
+
+Now, you can enter the real diameter of the cylinder in the field _Real distance \[mm\]_ (the diameter was 30 mm) and the time step in _time step \[ms\]_ (the frame rate was 400 Hz = 2.5 ms). The precision of this kind of calibration is pretty low, so external calibration images should really be used. Finally, you need to click _Apply calibration_ to activate the calibration:
+
+![](https://github.com/user-attachments/assets/121589d9-dba5-4a00-be2c-8ce8dea3f507)
+
+You could additionally set offsets and flip the coordinate system if you like, e.g. making the coordinate system start at the centre of the cylindrical rod. But this is fully optional and often not required.
+
+**(Additional note: If you are** _**not interested in velocities, but only in displacements**_**, then proceed as explained above, but enter "0" as time step. Then all data output will be displacement and not velocity)**
+
+If you again click on some vectors in the image, the velocity will be displayed in real units (m/s). The free flow velocity in this experiment was around -0.2 m/s (the negative sign means that the flow is from right-to-left with the standard coordinate system orientation):
+
+![](https://github.com/user-attachments/assets/a5da166b-f26f-40e2-87a1-bcf2a0499371)
