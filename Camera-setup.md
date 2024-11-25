@@ -70,7 +70,7 @@ Done. You can now use your pco camera in the PIVlab_GUI.
 
 15. Also keep in mind that you need a fast SSD to write data from RAM in a reasonable time. And the SSD should also be large enough!
 
-# Configuration in eGrabber Studio
+## Configuration in eGrabber Studio
 ![](https://github.com/Shrediquette/PIVlab/blob/main/images/Optronis_setup_1.JPG)
 ![](https://github.com/Shrediquette/PIVlab/blob/main/images/Optronis_setup_2.JPG)
 ![](https://github.com/Shrediquette/PIVlab/blob/main/images/Optronis_setup_3.JPG)
