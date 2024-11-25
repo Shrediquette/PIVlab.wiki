@@ -1,5 +1,6 @@
 # What is it?
-PIVlab is a graphical user interface (GUI) based particle image velocimetry (PIV) software. It can be used to control OPTOLUTION's lasers, cameras and synchronizers, and of course it calculates the velocity distribution within imported (or captured) particle image pairs. It can also be used to derive, display and export multiple parameters of the flow pattern. The simple, GUI makes PIV data acquisition and data post-processing fast and efficient.
+
+PIVlab is a graphical user interface (GUI) based particle image velocimetry (PIV) software. It can be used to control [OPTOLUTION's lasers, cameras and synchronizers](https://optolution.com/en/products/particle-image-velocimetry-piv/), and of course it calculates the velocity distribution within imported (or captured) particle image pairs. It can also be used to derive, display and export multiple parameters of the flow pattern. The simple, GUI makes PIV data acquisition and data post-processing fast and efficient.
 
 _**Still not sure what exactly PIVlab is, how it looks like, and if it is easy enough to use?**_ Then have a look at a quick [video demo of how PIVlab looks like](https://www.youtube.com/watch?v=P9HDj4oGS98) (very old video, but it shows the principle). Some example results [are presented here](https://www.youtube.com/watch?v=LXtrEX5X6SI). Many researchers have published papers (> 3000) with the help of PIVlab in the past, [you can find an overview here](https://scholar.google.de/scholar?cites=819244312015141543) and scan through their results.
 
@@ -24,7 +25,7 @@ You can get support in the [Google Groups forum](https://groups.google.com/forum
 
 # Documentation
 
-There are papers published on PIVlab by me, they give some background information: 
+There are papers published on PIVlab by me, they give some background information:
 
 *   [2014 paper in Journal of Open Research Software](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.bl)
 *   [2014 PhD thesis, chapter on PIV](https://pure.rug.nl/ws/portalfiles/portal/14094707/Chapter_2.pdf)
