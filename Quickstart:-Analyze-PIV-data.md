@@ -136,4 +136,4 @@ The scaling of vectors can be modified by selecting _Plot ->_ _Modify plot appea
 
 ![](https://github.com/user-attachments/assets/2707d658-1fd2-4686-8135-6325c82de96f)
 
-Almost all steps mentioned above are also shown in three video tutorials. Furthermore these tutorials show how to work and analyze your results and how to export results in various formats. Watch these videos here.
+Almost all steps mentioned above are also shown in three video tutorials. Furthermore these tutorials show how to work and analyze your results and how to export results in various formats. [Watch these videos here.](https://github.com/Shrediquette/PIVlab/wiki/Video-tutorials)
