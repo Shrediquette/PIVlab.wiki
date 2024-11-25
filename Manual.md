@@ -40,10 +40,19 @@ We want to use the basic mode and draw a circle over the dark rod: Click _circle
 
 ![](https://github.com/user-attachments/assets/b39584b5-0623-4672-a56d-424564444a17)
 
-Additionally, we want to mask the shadows on top of the rod. Click the _brighter_ button multiple times to enhance the display brightness a bit to make it easier to see the shadows.
+Because the cylindrical rod doesn’t move from one frame to the other, you can apply the mask to all frames of the current session by clicking _Copy mask to all frames_. You can always draw more than one mask if necessary.
 
-![](https://github.com/user-attachments/assets/7e3906a8-cbaa-4e51-b5b5-34db16ae36e9)
+## **Image pre-processing**
 
-Now, click on _Polygon_ to draw polygons over the shadows. Left click to set points, right click or double click to end the polygon. To cancel drawing a polygon, click ESC. To delete a polygon after it has been drawn, right click on the shape and select _Delete Polygon._
+PIVlab offers a number of image pre-processing techniques, that can significantly enhance the quality of your analyses. Click on _Image settings_ -> _Image pre-processing_. Contrast-limited adaptive histogram equalization (_CLAHE_) is enabled by default. This filter locally enhances the contrast in the images. The other pre-processing filters can be handy as well, but will not be used in this example. You can also move your mouse over the check boxes to see some tool tips with more information on the filters. Always remember to apply your selection by clicking "Apply and preview current frame". The filters will be automatically applied to all frames in your current PIVlab session. 
 
-![](https://github.com/user-attachments/assets/f14b5171-f4a9-4204-9715-85b54cb22404)
+![](https://github.com/user-attachments/assets/ff44abcf-f228-4abe-8129-ab424d50fc05)
+
+### **PIV settings**
+
+Proceed to _Analysis_ \-> _PIV settings_ to setup the cross-correlation for your image data. PIVlab features three different correlation algorithms: _Multipass FFT window deformation, ensemble multipass FFT window deformation, single pass direct cross correlation and optical flow (wavelet based, wOFV)._
+
+The _Multipass FFT window deformation_ algorithm is enabled by default, and in most situations, it delivers the best / most robust results. By selecting this algorithm, your data will be analysed in several passes: The first pass uses relatively large interrogation areas to calculate the displacement of your image data reliably. The larger the interrogation areas, the better the signal-to-noise ratio, and the more robust is the cross correlation. But large interrogation areas will only give a very low vector resolution ("vectors per frame"). That is why you should decrease the size of the interrogation windows in the following passes. The displacement information of the first pass is used to offset the interrogation areas in the second pass and so on. This procedure yields a high vector resolution, a high signal-to-noise ratio, and a high dynamic velocity range. The interrogation areas of later passes are not only displaced, but they are also deformed. Read [my paper for more information on this](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.bl).  
+The general recommendation is to use about three passes (the more passes you use, the better will be the result, but it will also take a while to compute). Start with big interrogation areas (e.g. 128 pixels) and decrease gradually in the following passes (e.g. 64 pixels in pass 2, 32 pixels in pass 3). You don't need to use 'power of two' numbers for the size of the areas (this is because MATLAB uses [FFTW](http://www.fftw.org/) for the correlation, and that can handly arbitrary sizes):
+
+![](https://github.com/user-attachments/assets/e868a565-de43-41a4-bca0-7fc6f3d3f9f6)
