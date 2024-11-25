@@ -7,7 +7,7 @@ PIVlab uses "tool tips" everywhere. When you would like to see more information 
 
 # Tutorial - Analyzing a series of images
 
-This tutorial will show you how to process a series of image pairs. Some of the possibilities of PIVlab will be demonstrated.
+This tutorial will show you how to process a series of image pairs. Some of the possibilities of PIVlab will be demonstrated. I recommend to read this tutorial while performing the steps in PIVlab. This will teach you to use the most important features of PIVlab. After this, feel free to [watch the video tutorials.](https://github.com/Shrediquette/PIVlab/wiki/Video-tutorials)
 
 ## Import images
 
