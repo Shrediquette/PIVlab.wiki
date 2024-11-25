@@ -1,8 +1,6 @@
-_**This page summarizes all information and documentation that is available for PIVlab. You can find links to video tutorials, papers and the forum here.**_
+# What is it?
 
-# Demo
-
-Not sure what PIVlab is, how it looks like, and if it is easy enough to use? Then have a look at a quick [video demo of how PIVlab looks like](https://www.youtube.com/watch?v=P9HDj4oGS98) (very old video, but it shows the principle). Some example results [are presented here](https://www.youtube.com/watch?v=LXtrEX5X6SI). Many researchers have published papers (> 3000) with the help of PIVlab in the past, [you can find an overview here](https://scholar.google.de/scholar?cites=819244312015141543) and scan through their results.
+Not sure what exactly PIVlab is, how it looks like, and if it is easy enough to use? Then have a look at a quick [video demo of how PIVlab looks like](https://www.youtube.com/watch?v=P9HDj4oGS98) (very old video, but it shows the principle). Some example results [are presented here](https://www.youtube.com/watch?v=LXtrEX5X6SI). Many researchers have published papers (> 3000) with the help of PIVlab in the past, [you can find an overview here](https://scholar.google.de/scholar?cites=819244312015141543) and scan through their results.
 
 # Installation instructions
 
