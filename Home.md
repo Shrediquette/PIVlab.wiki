@@ -13,13 +13,13 @@ PIVlab needs Matlab and the image processing toolbox to run. It is compatible wi
 My preferred method is to download the zip file from GitHub by going [here](https://github.com/Shrediquette/PIVlab/releases), click 'Source code (zip)' of the latest release and extract the contents to a new folder in your Matlab work directory. Then run PIVlab\_GUI.m.  
 Alternatively, download the latest 'PIVlab.mltbx' from [here](https://github.com/Shrediquette/PIVlab/releases), and run it on your computer. It will automatically add the PIVlab toolbox and app in your Matlab installation.
 
+# Tutorials
+
+A text-based quickstart manual for PIVlab with step-by-step instructions [is available here](https://github.com/Shrediquette/PIVlab/wiki/Quickstart:-Analyze-PIV-data). If you prefer watching videos, you can watch the tutorial videos [here](https://github.com/Shrediquette/PIVlab/wiki/Video-tutorials).
+
 # Support
 
 You can get support in the [Google Groups forum](https://groups.google.com/forum/?hl=en-GB#!forum/pivlab). Usually I am very responsive. If you have problems analyzing your data, please always provide the original data in the forum. And if I have a fix or a solution for your problem, please give me feedback if it worked!
-
-# Tutorial
-
-A tutorial for PIVlab with step-by-step instructions [is available here](https://pivlab.blogspot.com/p/blog-page_19.html). If you prefer watching videos, you can watch three tutorial videos here: [Part 1/3](https://www.youtube.com/watch?v=g2hcTRAzBvY), [Part 2/3](https://www.youtube.com/watch?v=15RTs_USHFk) and [Part 3/3](https://www.youtube.com/watch?v=47NCB_RFiE8).
 
 # Documentation
 
