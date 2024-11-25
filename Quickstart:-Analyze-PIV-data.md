@@ -88,3 +88,29 @@ You could additionally set offsets and flip the coordinate system if you like, e
 If you again click on some vectors in the image, the velocity will be displayed in real units (m/s). The free flow velocity in this experiment was around -0.2 m/s (the negative sign means that the flow is from right-to-left with the standard coordinate system orientation):
 
 ![](https://github.com/user-attachments/assets/a5da166b-f26f-40e2-87a1-bcf2a0499371)
+
+## **Data validation/filtering (optional)**
+
+Some erroneous vectors might show up due to poorly illuminated regions in the image or strong out-of-plane flow:
+
+![](https://github.com/user-attachments/assets/672da336-643a-43b4-8925-b9e030c737c3)
+
+For our example data set, there are hardly any outliers, but usually there are quite a number of them. They can be removed and interpolated by selecting _Validation_ -> _Velocity based validation_. There are several ways to filter your data. Start by setting velocity limits. Vectors outside of these limits will be rejected. Click _Select velocity limits:_
+
+![](https://github.com/user-attachments/assets/29995959-fc80-4918-8071-a3f82bcde58e)
+
+Draw a rectangle (click + hold left mouse button and drag the mouse) over the vectors that you would like to keep:
+
+![](https://github.com/user-attachments/assets/f8776008-3803-4be2-8b59-f921a8a88bf0)
+
+The best practice is to enable only this velocity limit filter first. Apply this filter to some frames and check if it really only removes erroneous vectors. It should not remove any valid data. If it does, clear the velocity limits and find some better limits. When this is finished, you can enable additional filters to remove erroneous vectors that may have remained: You should enable the standard deviation filter (set to n = 8) and the local median filter with a threshold between 1 and 3. Click on _Apply to all frames_ to perform the velocity based validation/filtering. 
+
+There are additional powerful filters in _Post processing_ -> _Image based validation._ They do not filter data using the velocity vectors, but they use the raw input images to control filtering. That is why these filters need more computation time and take some time to calculate. You could e.g. suppress vectors in bright regions (e.g. caused by reflections), or in regions that have a low contrast (e.g. shadows or areas without seeding particles). Furthermore, you could suppress vectors that are in image regions that have a low correlation. Experiment with the settings if you like:
+
+![](https://github.com/user-attachments/assets/5c203c7b-6ff9-43f5-9f57-99159a8def60)
+
+If the checkbox _Interpolate missing data_ is enabled, vectors will be filtered out and then replaced by interpolated vectors. These vectors are shown in orange. **Take care that you are not interpolating all the data you're interested in accidentally!**
+
+Finally, click _Apply to all frames_ again and scan through all the frames (by using the slider on the lower left) to check if all data looks good. As mentioned above, interpolated vectors will be displayed in orange. You can also disable interpolation. **You should always aim for having only a very small amount of orange vectors, as these are not measured displacements / velocities, but just interpolated data!** If there are remaining erroneous vectors, try changing the velocity limits, or the other validation filters. You can also reject individual vectors by clicking _Manually reject vector_ in the _Velocity based validation_ panel. 
+
+Also check the _Valid detection probability (VDP)_ shown in the green / yellow / red box at the bottom: It should be above 90 % (but this strongly depends on your experimental conditions).
