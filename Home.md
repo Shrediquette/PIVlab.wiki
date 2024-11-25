@@ -23,7 +23,11 @@ You can get support in the [Google Groups forum](https://groups.google.com/forum
 
 # Documentation
 
-A [software paper](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.bl/) summarizes information on PIVlab. And a chapter in my [PhD thesis shows some extensive accuracy tests](http://www.rug.nl/research/portal/files/14094707/Chapter_2.pdf).
+There are papers published on PIVlab by me, they give some background information: 
+
+*   [2014 paper in Journal of Open Research Software](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.bl)
+*   [2014 PhD thesis, chapter on PIV](https://pure.rug.nl/ws/portalfiles/portal/14094707/Chapter_2.pdf)
+*   [2021 paper in Journal of Open Research Software](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.334)
 
 # Contribute
 
