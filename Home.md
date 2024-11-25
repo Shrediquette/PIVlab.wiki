@@ -2,7 +2,11 @@
 
 PIVlab is a free graphical user interface (GUI) based particle image velocimetry (PIV) software and is currently the most frequently cited PIV software on the market. It can be used to control [OPTOLUTION's lasers, cameras and synchronizers](https://optolution.com/en/products/particle-image-velocimetry-piv/), and of course it calculates the velocity distribution within imported (or captured) particle image pairs. It can also be used to derive, display and export multiple parameters of the flow pattern. The simple, GUI makes PIV data acquisition and data post-processing fast and efficient.
 
-**PIVlab is now available as a stand-alone tool, free of charge and open source for everyone. It does not require Matlab anymore. But Matlab is a great tool to work with data, so I would recommend it anyway.**
+**You can use PIVlab:**
+* As a free stand-alone program for windows computers (all features, no requirements)
+* As free toolbox inside Matlab for every operating system (all features, Matlab required)
+* As free web browser-based app by using Matlab online (no hardware interaction, free Mathworks account required)
+
 
 _**Still not sure what exactly PIVlab is, how it looks like, if it is easy enough to use, and if it really is a good choice for doing PIV?**_ Then have a look at a quick [video demo of how PIVlab looks like](https://www.youtube.com/watch?v=P9HDj4oGS98) (very old video, but it shows the principle). Some example results [are presented here](https://www.youtube.com/watch?v=LXtrEX5X6SI). Many researchers have published papers (>5000)  in high impact journals with the help of PIVlab in the past. Papers citing PIVlab can be found via [this Google Scholar link](https://scholar.google.de/scholar?hl=de&as_sdt=0%2C5&q=%28%22pivlab%22+%7C+%22piv+lab%22%29+AND+%28%22piv%22+%7C+%22particle+image+velocimetry%22%29+-%22%40pivlab.net%22&btnG=).
 
