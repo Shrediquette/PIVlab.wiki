@@ -1,17 +1,17 @@
 # How to setup PIVlab and import images into PIVlab
-[Youtube video](https://youtu.be/g2hcTRAzBvY)
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/g2hcTRAzBvY/0.jpg)](http://www.youtube.com/watch?v=g2hcTRAzBvY "PIVlab tutorial 1")
 
 # Images preprocessing, find suitable PIV settings, data validation
-[Youtube video](https://www.youtube.com/watch?v=15RTs_USHFk)
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/15RTs_USHFk/0.jpg)](http://www.youtube.com/watch?v=15RTs_USHFk "PIVlab tutorial 2")
 
 # Derive parameters, extract data and export data in PIVlab.
-[Youtube video](https://www.youtube.com/watch?v=47NCB_RFiE8)
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/47NCB_RFiE8/0.jpg)](http://www.youtube.com/watch?v=47NCB_RFiE8 "PIVlab tutorial 3")
 
 # Drawing masks
 tbd
 
 # General information about lasers, frame-straddling etc. in PIVlab
-[Youtube video](https://www.youtube.com/watch?v=8B5M31NWlJc)
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/8B5M31NWlJc/0.jpg)](http://www.youtube.com/watch?v=8B5M31NWlJc "PIVlab full PIV system")
 
 # Interview with William about PIVlab
-[Inspiring computing podcast](https://www.buzzsprout.com/2107763/15106425)
+**[Inspiring computing podcast](https://www.buzzsprout.com/2107763/15106425)**
